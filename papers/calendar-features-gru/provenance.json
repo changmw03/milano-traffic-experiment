@@ -1,0 +1,43 @@
+{
+  "title": "Calendar Features for GRU-Based Cellular Traffic Forecasting: A Single-Grid Case Study in Milan",
+  "author": "Myoung Woo Chang",
+  "repository": "https://github.com/changmw03/milano-traffic-experiment",
+  "experiment_source_commit": "8ab87b1a7ee5d09d8b654fe0e67d600093c53c9b",
+  "new_model_training": false,
+  "experiment": {
+    "square_id": 1,
+    "period_local": [
+      "2013-11-01",
+      "2013-11-28"
+    ],
+    "timezone": "Europe/Rome",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "lead_hours": [
+      1,
+      3,
+      6,
+      12,
+      24
+    ]
+  },
+  "source_sha256": {
+    "milano-traffic-forecasting/outputs/research_nov01_28/metrics.csv": "f16948ed18172d5e12db2393d1f9e751232807eea29a068a8ec0db5be0a594cc",
+    "milano-traffic-forecasting/outputs/research_nov01_28/manifest.json": "b8bd595b0c015d598d60977235ec3f2f55bf102eb111fbe04156b07ea552104d",
+    "milano-traffic-forecasting/outputs/research_nov01_28/result_audit.json": "ed78f9b401af01f704b161e931745f192aeee237a8a0e13ebdb6d5f98909cf64",
+    "milano-traffic-forecasting/outputs/research_nov01_28/requirements-lock.txt": "937c5924a59e599fb70c80ff65bf01797c5b8886bf8e2ebfbf7f9e73dbfdb288",
+    "milano-traffic-forecasting/outputs/nov01_28/series.csv": "f46b09ddc532d159ab48ae609675e853e793979f42b6fc23c547115d90136a70"
+  },
+  "artifact_sha256": {
+    "Calendar_Features_GRU_Milan.docx": "deeea5acd66aeb6b02052842fc334fe3790228f61587d3cf5bad3838b5e89a59",
+    "Calendar_Features_GRU_Milan.pdf": "4d3d54abd981914621ce00d48e5fae8cbc2a522a746d89c3d00703baf752f500",
+    "paper.md": "1fc635764da7a33bcc261a9e5786c420f6628c1dd3729aab2ab695fe3163e07a",
+    "README.md": "5ae9a6243bcc9a2b201d0ef3f7cab2e137f02b781abba56750413b1d81e79410",
+    "references.bib": "5cb87479bc88b4a752d97fa031c813a8fca2d18b1094d79c7bf372a05a5e5270",
+    "figures/actual_vs_predictions_seed42.png": "46628f632032d9d26b8a07c4cbb1030024b23adfdab183239f35398d473c1287",
+    "figures/horizon_performance.png": "55e7bb8967bcf792b03f0462dbbe2d0a28c70b9bfca082df79ddf027f2c575a6"
+  }
+}
